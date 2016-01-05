@@ -39,7 +39,7 @@ Treat this as an area for placing certain brainstorming ideas, if you have somet
 **Tribal Pagan**
 * Ancestral Worship: The tribal worship of ancestors and ancestor spirits. Is totally unorganized, and covers hundreds of various faiths. **Canon**
 * Shamanism: Same as ancestor worship, but centres around shamans and spirit worlds. **Semi-Canon**
-* Totemism: Same as shamanism, but revolves around the belief that each individual has a single spirit animal or totem. **Semi-Canon **
+* Totemism: Same as shamanism, but revolves around the belief that each individual has a single spirit animal or totem. **Semi-Canon**
 * Animism: Same as Totemism, but revolves around the belief that animals and nature has spirits. In the fallout world this can extend to pre-war artifacts. **Semi-Canon**
 * Viper: The worship of snakes by the viper tribe. Has no hierarchy. **Canon**
 * Treeminders: Worshippers of [Harold](http://fallout.wikia.com/wiki/Harold) in the capital wasteland. Have a religious head and a organized church hierarchy. **Canon**
