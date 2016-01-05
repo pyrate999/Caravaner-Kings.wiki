@@ -18,7 +18,7 @@ Ideas of religions to add to the mod that contributors have come up with so far.
 * Christian: Generic non-denominational christian. No religious head. **Canon**
 * Disciples of Patrick: Catholic heresy who believe that St. Patrick is represented by the green paint on army gear, and that they must hoard as much army stuff as they can to bring him back. Have a Chaplain-General and a hierarchy of bishops. Found in western canada and montana. **Not Canon**
 
-**Coc**
+**CoC**
 * Children of the Cathedral: Worshippers of the Unity. Found in southern california, have a Elder and an organized church. **Canon**
 
 **Jewish**
@@ -31,7 +31,7 @@ Ideas of religions to add to the mod that contributors have come up with so far.
 
 **BoS**
 * Brotherhood of Steel: Semi-religious knightly order of technophiles. Led by a council of elders, and have a High Elder as religious head. **Canon**
-* Lyon's Brotherhood: Brotherhood Heresy. Same as the brotherhood of steel, but without the emphasis on technology. Semi-**Canon**
+* Lyon's Brotherhood: Brotherhood Heresy. Same as the brotherhood of steel, but without the emphasis on technology. **Semi-Canon**
 * Cult of Maxson: Brotherhood heresy dedicated to worshipping whatever maxson is around. No hierarchy. **Semi-Canon**
 
 **Tribal Pagan**
@@ -49,24 +49,24 @@ Ideas of religions to add to the mod that contributors have come up with so far.
 * _Possible room for some sort of 'burning man' heresy?_
 
 **Mormon**
-* Mormonism: A pre-war religions that flourished in rural areas, Mormonism has become a fairly major religion stretching along the I-15 from salt lake city to Alberta. Ruled by a president, there is also a system of religious leaders in each major Mormon faction. **Canon**
+* Mormonism: A pre-war religion that flourished in rural areas, Mormonism has become a fairly major religion stretching along the I-15 from salt lake city to Alberta. Ruled by a president, there is also a system of religious leaders in each major Mormon faction. **Canon**
 
 **Children of Atom**
 * Children of Atom: A new religion dedicated to the worship of Atom and radiation. Has a High Confessor and is organized. **Canon**
 * Apostles of the Holy Light: A heresy of the Children, the apostles believe that ghouls are the next stage in human evolution and that people should strive to become them. **Canon**
 
 **Refrencian**
-* Hubology: A pre-war cult that believes that everything is controlled by alien particles, they have a leader called AHS-9 and a ranking system based off of varying levels of AHS. Found in san francisco. **Canon**
+* [Hubology](http://fallout.wikia.com/wiki/Hubologists): A pre-war cult that believes that everything is controlled by alien particles, they have a leader called AHS-9 and a ranking system based off of varying levels of AHS. Found in San Francisco. **Canon**
 
 **Pre-War Cultist**
-*Reaver Movement: former raiders in the midwest who worship technology. Have no religious head and cannot be reformed. **Semi-Canon**
+*[Reaver Movement](http://fallout.wikia.com/wiki/Reaver_Movement): former raiders in the midwest who worship technology. Have a first ambassador and 4 other elders _Perhaps we could use the orthodox system_. **Semi-Canon**
 * American: People who idealize the idea of pre-war america so much that it is almost religion to them. No proper organization and no religious head. Not Canon, unless you count the enclave. **Semi-Canon**
-* Cult of Calvert: A brainwashed cult of tribals in point lookout who worship a brain in a jar. Religious head is Professor calvert. **Canon**
+* Cult of Calvert: A brainwashed cult of tribals in point lookout who worship a brain in a jar and punga fruit. Religious head is [Professor calvert](http://fallout.wikia.com/wiki/Calvert_(brain)). **Canon**
 
 **Ghoul Cult**
-* Renewal: Cult of ghouls in gecko led by a talking rat, Brain. Believe that ghouls can become human again. **Canon**
+* [Renewal](http://fallout.wikia.com/wiki/Renewal): Cult of ghouls in gecko led by a talking rat, Brain. Believe that ghouls can become human again. **Canon**
 * Bright Brotherhood: Ghoul cult in the Mojave that is dedicated to going to space to reach paradise. Leader is [Jason Bright](http://fallout.wikia.com/wiki/Jason_Bright). **Canon**
-* Church of the Lost - Ghoul cult in texas. No formal hierarchy. **Semi-Canon**
+* [Church of the Lost](http://fallout.wikia.com/wiki/Church_of_the_Lost) - Ghoul cult in texas. No formal hierarchy. **Semi-Canon**
 
 **Raider**
 * Raider: Raider: Generic Raider religion. No hierarchy, can raid. **Semi-Canon**
