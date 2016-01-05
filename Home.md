@@ -33,6 +33,45 @@ Treat this as an area for placing certain brainstorming ideas, if you have somet
 
 **BoS**
 * Brotherhood of Steel: Semi-religious knightly order of technophiles. Led by a council of elders, and have a High Elder as religious head. **Canon**
+* Lyon's Brotherhood: Brotherhood Heresy. Same as the brotherhood of steel, but without the emphasis on technology. Semi-**Canon**
+* Cult of Maxson: Brotherhood heresy dedicated to worshipping whatever maxson is around. No hierarchy. **Semi-Canon**
+
+**Tribal Pagan**
+* Ancestral Worship: The tribal worship of ancestors and ancestor spirits. Is totally unorganized, and covers hundreds of various faiths. **Canon**
+* Shamanism: Same as ancestor worship, but centres around shamans and spirit worlds. **Semi-Canon**
+* Totemism: Same as shamanism, but revolves around the belief that each individual has a single spirit animal or totem. **Semi-Canon **
+* Animism: Same as Totemism, but revolves around the belief that animals and nature has spirits. In the fallout world this can extend to pre-war artifacts. **Semi-Canon**
+* Viper: The worship of snakes by the viper tribe. Has no hierarchy. **Canon**
+* Treeminders: Worshippers of [Harold](http://fallout.wikia.com/wiki/Harold) in the capital wasteland. Have a religious head and a organized church hierarchy. **Canon**
+* Vault 13: Cult that worships vault 13 and the vault dweller. **Canon**
+* Cult of Ashur: Worshippers of Ishmael Ashur in the pitt. **Canon**
+
+**Legion**
+* Legion: The religion of the legion, who worship caesar as the Son of Mars. Religious head is Caesar. **Semi-Canon**
+* _Possible room for some sort of 'burning man' heresy?_
+
+**Mormon**
+* Mormonism: A pre-war religions that flourished in rural areas, Mormonism has become a fairly major religion stretching along the I-15 from salt lake city to Alberta. Ruled by a president, there is also a system of religious leaders in each major Mormon faction. **Canon**
+
+**Children of Atom**
+* Children of Atom: A new religion dedicated to the worship of Atom and radiation. Has a High Confessor and is organized. **Canon**
+* Apostles of the Holy Light: A heresy of the Children, the apostles believe that ghouls are the next stage in human evolution and that people should strive to become them. **Canon**
+
+**Refrencian**
+* Hubology: A pre-war cult that believes that everything is controlled by alien particles, they have a leader called AHS-9 and a ranking system based off of varying levels of AHS. Found in san francisco. **Canon**
+
+**Pre-War Cultist**
+*Reaver Movement: former raiders in the midwest who worship technology. Have no religious head and cannot be reformed. **Semi-Canon**
+* American: People who idealize the idea of pre-war america so much that it is almost religion to them. No proper organization and no religious head. Not Canon, unless you count the enclave. **Semi-Canon**
+* Cult of Calvert: A brainwashed cult of tribals in point lookout who worship a brain in a jar. Religious head is Professor calvert. **Canon**
+
+**Ghoul Cult**
+* Renewal: Cult of ghouls in gecko led by a talking rat, Brain. Believe that ghouls can become human again. **Canon**
+* Bright Brotherhood: Ghoul cult in the Mojave that is dedicated to going to space to reach paradise. Leader is [Jason Bright](http://fallout.wikia.com/wiki/Jason_Bright). **Canon**
+* Church of the Lost - Ghoul cult in texas. No formal hierarchy. **Semi-Canon**
+
+**Raider**
+* Raider: Raider: Generic Raider religion. No hierarchy, can raid. **Semi-Canon**
 
 ***
 
