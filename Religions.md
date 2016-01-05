@@ -59,7 +59,7 @@ Ideas of religions to add to the mod that contributors have come up with so far.
 * [Hubology](http://fallout.wikia.com/wiki/Hubologists): A pre-war cult that believes that everything is controlled by alien particles, they have a leader called AHS-9 and a ranking system based off of varying levels of AHS. Found in San Francisco. **Canon**
 
 **Pre-War Cultist**
-*[Reaver Movement](http://fallout.wikia.com/wiki/Reaver_Movement): former raiders in the midwest who worship technology. Have a first ambassador and 4 other elders _Perhaps we could use the orthodox system_. **Semi-Canon**
+*[Reaver Movement](http://fallout.wikia.com/wiki/Reaver_Movement): former raiders in the midwest who worship technology. Have a first ambassador and 4 other elders. Perhaps we could use the orthodox system. **Semi-Canon**
 * American: People who idealize the idea of pre-war america so much that it is almost religion to them. No proper organization and no religious head. Not Canon, unless you count the enclave. **Semi-Canon**
 * Cult of Calvert: A brainwashed cult of tribals in point lookout who worship a brain in a jar and punga fruit. Religious head is [Professor calvert](http://fallout.wikia.com/wiki/Calvert_(brain)). **Canon**
 
