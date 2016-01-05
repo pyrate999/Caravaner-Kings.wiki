@@ -1,2 +1,6 @@
 # Wiki
-Treat this as an area for placing certain brainstorming ideas, if you have something jot it down. But keep it organized!
+
+***
+
+Pages:
+* [Religions](https://github.com/pyrate999/Caravaner-Kings/wiki/Religions)
