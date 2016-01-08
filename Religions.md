@@ -62,6 +62,7 @@ Ideas of religions to add to the mod that contributors have come up with so far.
 * [Reaver Movement](http://fallout.wikia.com/wiki/Reaver_Movement): former raiders in the midwest who worship technology. Have a first ambassador and 4 other elders. Perhaps we could use the orthodox system. **Semi-Canon**
 * American: People who idealize the idea of pre-war america so much that it is almost religion to them. No proper organization and no religious head. Not Canon, unless you count the enclave. **Semi-Canon**
 * Cult of Calvert: A brainwashed cult of tribals in point lookout who worship a brain in a jar and punga fruit. Religious head is [Professor calvert](http://fallout.wikia.com/wiki/Calvert_(brain)). **Canon**
+* El Gavallo: Religion of the carlords of detroit. Worships a massive metal horse that they believe to gallop through the underworld at night, carrying the souls of those who died in the great war upon it's back. **Not Canon**
 
 **Ghoul Cult**
 * [Renewal](http://fallout.wikia.com/wiki/Renewal): Cult of ghouls in gecko led by a talking rat, Brain. Believe that ghouls can become human again. **Canon**
@@ -70,3 +71,6 @@ Ideas of religions to add to the mod that contributors have come up with so far.
 
 **Raider**
 * Raider: Raider: Generic Raider religion. No hierarchy, can raid. **Semi-Canon**
+
+**Native American**
+*Seafolk: Religion in the pacific northwest based on a mixture of christian and northwest native religions. Found mainly along coasts and worships a great whale upon whose back a prophet rides. **Not Canon**
