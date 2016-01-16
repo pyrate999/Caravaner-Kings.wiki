@@ -71,6 +71,7 @@ Ideas of religions to add to the mod that contributors have come up with so far.
 
 **Raider**
 * Raider: Raider: Generic Raider religion. No hierarchy, can raid. **Semi-Canon**
+* Slaver: Generic Slaver Religion. No proper religious hierarchy, can raid for slaves. **Semi-Canon**
 
 **Native American**
-*Seafolk: Religion in the pacific northwest based on a mixture of christian and northwest native religions. Found mainly along coasts and worships a great whale upon whose back a prophet rides. **Not Canon**
+* Seafolk: Religion in the pacific northwest based on a mixture of christian and northwest native religions. Found mainly along coasts and worships a great whale upon whose back a prophet rides. **Not Canon**
